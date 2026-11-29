@@ -6,7 +6,7 @@
 <br/>שלום 👋 — I build tools that make agents reliable on real-world Israeli data.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Shtibel1-181717?logo=github)](https://github.com/Shtibel1)
-[![cbs-mcp](https://img.shields.io/badge/latest-cbs--mcp-0f766e)](https://github.com/Shtibel1/cbs-mcp)
+[![knesset-mcp](https://img.shields.io/badge/latest-knesset--mcp-4f46e5)](https://github.com/Shtibel1/knesset-mcp)
 
 </div>
 
@@ -24,7 +24,17 @@
 <tr>
 <td colspan="2" valign="top">
 
-#### [cbs-mcp](https://github.com/Shtibel1/cbs-mcp) · v0.3.0 · new
+#### [knesset-mcp](https://github.com/Shtibel1/knesset-mcp) · v0.1.0 · new
+MCP server for the Israeli Knesset's open data (הכנסת): seats per faction and a one-call snapshot of the current Knesset, members found by Hebrew name in any word order with their faction and roles, bills (הצעות חוק) filtered by title, kind, legislative status or initiator and shown with committee, law number, named initiators and documents, committee sessions with full agendas for the coming week, plenum sessions, the register of Israeli laws including the Basic Laws, and parliamentary questions (שאילתות) by ministry and answer status. It joins the Knesset's lookup tables for you and works around the OData service's quirks (100-row pages, an HTTP 473 on valid filters, a ~2 KB URL limit). 12 tools, resources and templates; 68 tests replay recorded API responses; stdio or stateless Streamable HTTP, with Docker.
+
+`TypeScript` `MCP` `OData` `Streamable HTTP` `Docker` `open-data`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### [cbs-mcp](https://github.com/Shtibel1/cbs-mcp) · v0.3.0
 MCP server for the Israel Central Bureau of Statistics price indices: the CPI (מדד המחירים לצרכן) and ~1,350 other indices (housing, construction inputs, producer prices...) with English/Hebrew search, history that stays correct across CBS base changes, multi-index comparison, a one-call CPI summary and a הצמדה למדד calculator. It links by index month locally or by the index known on a date through the official CBS calculator, and the two agree to the agora (100 ₪, 11/2019 → 11/2025 = 117.25 ₪). Year-by-year inflation tables back to 1951 with the Bank of Israel 1–3% target check, and (v0.3.0) linked payment schedules — rent or contractor instalments, each payment linked to the index known on its date, with linkage differentials, totals and estimates for future payments, matching the official calculator. 106 tests replay recorded API responses; runs over stdio or stateless Streamable HTTP, with Docker.
 
 `TypeScript` `MCP` `Streamable HTTP` `Docker` `fintech` `open-data`
