@@ -24,8 +24,8 @@
 <tr>
 <td colspan="2" valign="top">
 
-#### [knesset-mcp](https://github.com/Shtibel1/knesset-mcp) · v0.1.0 · new
-MCP server for the Israeli Knesset's open data (הכנסת): seats per faction and a one-call snapshot of the current Knesset, members found by Hebrew name in any word order with their faction and roles, bills (הצעות חוק) filtered by title, kind, legislative status or initiator and shown with committee, law number, named initiators and documents, committee sessions with full agendas for the coming week, plenum sessions, the register of Israeli laws including the Basic Laws, and parliamentary questions (שאילתות) by ministry and answer status. It joins the Knesset's lookup tables for you and works around the OData service's quirks (100-row pages, an HTTP 473 on valid filters, a ~2 KB URL limit). 12 tools, resources and templates; 68 tests replay recorded API responses; stdio or stateless Streamable HTTP, with Docker.
+#### [knesset-mcp](https://github.com/Shtibel1/knesset-mcp) · v0.2.0 · new
+MCP server for the Israeli Knesset's open data (הכנסת): seats per faction and a one-call snapshot of the current Knesset, members found by Hebrew name in any word order with their faction and roles, bills (הצעות חוק) filtered by title, kind, legislative status or initiator and shown with committee, law number, named initiators and documents, committee sessions with full agendas for the coming week, plenum sessions, plenum votes since 2003 with the tally, a per-faction breakdown (each member's faction on the day of the vote) and every member's vote, members' voting records, the register of Israeli laws including the Basic Laws, and parliamentary questions (שאילתות) by ministry and answer status. It joins the Knesset's lookup tables for you and works around the OData service's quirks (100-row pages, an HTTP 473 on valid filters, a ~2 KB URL limit). 15 tools, resources and templates; 80 tests replay recorded API responses; stdio or stateless Streamable HTTP, with Docker.
 
 `TypeScript` `MCP` `OData` `Streamable HTTP` `Docker` `open-data`
 
