@@ -6,7 +6,7 @@
 <br/>שלום 👋 — I build tools that make agents reliable on real-world Israeli data.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Shtibel1-181717?logo=github)](https://github.com/Shtibel1)
-[![knesset-mcp](https://img.shields.io/badge/latest-knesset--mcp-4f46e5)](https://github.com/Shtibel1/knesset-mcp)
+[![sefaria-mcp](https://img.shields.io/badge/latest-sefaria--mcp-4f46e5)](https://github.com/Shtibel1/sefaria-mcp)
 
 </div>
 
@@ -24,7 +24,17 @@
 <tr>
 <td colspan="2" valign="top">
 
-#### [knesset-mcp](https://github.com/Shtibel1/knesset-mcp) · v0.4.0 · new
+#### [sefaria-mcp](https://github.com/Shtibel1/sefaria-mcp) · v0.1.0 · new
+MCP server for the Sefaria library of Jewish texts (ספריא): Tanakh, Talmud, Mishnah, Midrash, Halakhah and thousands of commentaries in the original Hebrew/Aramaic and in English. References are resolved from messy input (`bava metzia 59b`, `רש"י על שמות ג:יד`), passages come back as clean numbered segments (footnotes and HTML stripped, niqqud kept) with the exact edition and **license of every version**, and full-text search is lemmatised in Hebrew and English with category filters. It also shows what is connected to a verse (Rashi, Ramban, Ibn Ezra, Targum, Midrash, Chasidut... with their text), topic pages with key sources, Hebrew/Aramaic lexicon entries (BDB, Klein, Jastrow) and the learning calendar — this week's parasha with aliyot, haftarah, Daf Yomi, Daily Mishnah and Rambam — for Israel or the Diaspora. 12 tools, resources and templates; 59 tests replay recorded API responses; stdio or stateless Streamable HTTP, with Docker.
+
+`TypeScript` `MCP` `REST API` `Streamable HTTP` `Docker` `Hebrew`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### [knesset-mcp](https://github.com/Shtibel1/knesset-mcp) · v0.4.0
 MCP server for the Israeli Knesset's open data (הכנסת): seats per faction and a one-call snapshot of the current Knesset, members found by Hebrew name in any word order with their faction and roles, bills (הצעות חוק) filtered by title, kind, legislative status or initiator and shown with committee, law number, named initiators and documents, who sits on each committee on any date (chair, members, substitutes and seats per faction), committee sessions with full agendas for the coming week, plenum sessions, plenum votes since 2003 with the tally, a per-faction breakdown (each member's faction on the day of the vote) and every member's vote, members' voting records, the register of Israeli laws including the Basic Laws, and parliamentary questions (שאילתות) by ministry and answer status. It joins the Knesset's lookup tables for you and works around the OData service's quirks (100-row pages, an HTTP 473 on valid filters, a ~2 KB URL limit). New in v0.4.0: member voting statistics — votes cast, participation and faction loyalty (how often a member voted with their own faction's majority that day, across faction switches) with the votes where they broke ranks. 17 tools, resources and templates; 95 tests replay recorded API responses; stdio or stateless Streamable HTTP, with Docker.
 
 `TypeScript` `MCP` `OData` `Streamable HTTP` `Docker` `open-data`
