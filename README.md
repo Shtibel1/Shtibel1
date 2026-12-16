@@ -54,8 +54,8 @@ MCP server for the Israel Central Bureau of Statistics price indices: the CPI (�
 <tr>
 <td width="50%" valign="top">
 
-#### [hebrew-il-mcp](https://github.com/Shtibel1/hebrew-il-mcp) · v0.8.0
-MCP server giving AI agents deterministic Israeli & Hebrew tools (stdio or stateless Streamable HTTP): ת״ז / ח.פ validation, phone normalization, Israeli IBAN, plates, postal codes / city lookup (מיקוד), date-aware מע״מ, bank holidays / business days, Hebrew calendar, gematria, and MCP resources (`hebrew-il://today` in Israel time, VAT history, bank codes, localities, holidays per year). New in v0.8.0: numbers and shekel amounts in Hebrew words (סכום במילים) for cheques, invoices and contracts — correct gender agreement (שלושה שקלים, שתי אגורות), dual and construct forms (מאתיים, שלושת אלפים, שני מיליון), ו only before the last component, rounding to agorot and an optional בלבד. 132 tests.
+#### [hebrew-il-mcp](https://github.com/Shtibel1/hebrew-il-mcp) · v0.9.0
+MCP server giving AI agents deterministic Israeli & Hebrew tools (stdio or stateless Streamable HTTP): ת״ז / ח.פ validation, phone normalization, Israeli IBAN, plates, postal codes / city lookup (מיקוד), date-aware מע״מ, bank holidays / business days, Hebrew calendar, gematria, and MCP resources (`hebrew-il://today` in Israel time, VAT history, bank codes, localities, holidays per year). New in v0.9.0: `fix_keyboard_layout` fixes text typed on the wrong keyboard layout (ג'יבריש) with an exact Israeli-keyboard key map — `akuo' nv eurv?` → `שלום, מה קורה?`, `יקךךם` → `hello` — converting `,`/`.`/`;` to ת/ץ/ף only inside words. Also numbers and shekel amounts in Hebrew words (סכום במילים) with correct gender agreement. 18 tools, 147 tests.
 
 `TypeScript` `MCP` `Zod` `Vitest`
 
