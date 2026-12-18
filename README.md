@@ -6,7 +6,7 @@
 <br/>שלום 👋 — I build tools that make agents reliable on real-world Israeli data.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Shtibel1-181717?logo=github)](https://github.com/Shtibel1)
-[![sefaria-mcp](https://img.shields.io/badge/latest-sefaria--mcp-4f46e5)](https://github.com/Shtibel1/sefaria-mcp)
+[![il-transit-mcp](https://img.shields.io/badge/latest-il--transit--mcp-0284c7)](https://github.com/Shtibel1/il-transit-mcp)
 
 </div>
 
@@ -24,7 +24,17 @@
 <tr>
 <td colspan="2" valign="top">
 
-#### [sefaria-mcp](https://github.com/Shtibel1/sefaria-mcp) · v0.2.0 · new
+#### [il-transit-mcp](https://github.com/Shtibel1/il-transit-mcp) · v0.1.0 · new
+MCP server for Israeli public transit powered by the Open Bus Stride API (GTFS + SIRI, no API key): bilingual Hebrew/English operator lookup (Egged, Dan, Israel Railways, Kavim, Metropoline, Cfir, Dankal...), route search with parsed `<->` origin/destination and GTFS route type labels, stop search by 5-digit MOT code (`מק"ט תחנה`) or hyphen-normalized Hebrew city, scheduled departures with Israel-time formatting and average headway, ordered stop-by-stop ride itineraries, planned-vs-actual route reliability (execution rate, ghost buses, on-time/early/late buckets, avg/median/p90/max delays), national operator performance scorecards, and real-time SIRI GPS vehicle locations with speed and active-vehicle summaries. 10 tools and 2 MCP resources (`transit://operators`, `transit://reliability/yesterday`); 70 offline tests replay recorded live Stride API responses; stdio or stateless Streamable HTTP, with non-root Docker.
+
+`TypeScript` `MCP` `GTFS` `SIRI` `Streamable HTTP` `Docker` `open-data`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### [sefaria-mcp](https://github.com/Shtibel1/sefaria-mcp) · v0.2.0
 MCP server for the Sefaria library of Jewish texts (ספריא): Tanakh, Talmud, Mishnah, Midrash, Halakhah and thousands of commentaries in the original Hebrew/Aramaic and in English. References are resolved from messy input (`bava metzia 59b`, `רש"י על שמות ג:יד`), passages come back as clean numbered segments (footnotes and HTML stripped, niqqud kept) with the exact edition and **license of every version**, and full-text search is lemmatised in Hebrew and English with category filters. It also shows what is connected to a verse (Rashi, Ramban, Ibn Ezra, Targum, Midrash, Chasidut... with their text), topic pages with key sources, Hebrew/Aramaic lexicon entries (BDB, Klein, Jastrow) and the learning calendar — this week's parasha with aliyot, haftarah, Daf Yomi, Daily Mishnah and Rambam — for Israel or the Diaspora. 12 tools, resources and templates, plus MCP prompts for guided study (a passage from five angles, today's Daf Yomi or parasha resolved from the calendar, topics, word studies) with argument completion; 71 tests replay recorded API responses; stdio or stateless Streamable HTTP, with Docker.
 
 `TypeScript` `MCP` `REST API` `Streamable HTTP` `Docker` `Hebrew`
