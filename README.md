@@ -72,8 +72,8 @@ MCP server giving AI agents deterministic Israeli & Hebrew tools (stdio or state
 </td>
 <td width="50%" valign="top">
 
-#### [il-opendata-mcp](https://github.com/Shtibel1/il-opendata-mcp) · v0.7.0
-MCP server for data.gov.il (CKAN) so agents can browse publishing ministries, search datasets, inspect resources and query datastore records. v0.7.0 adds `profile_resource`, which profiles every field from one sample request (inferred kinds, missing rates, ranges, top values) and flags traps such as dates or numbers stored as text. It joins `count_records` (exact totals and per-value breakdowns over millions of rows), `list_field_values`, sorting and multi-value filters, MCP resources and a shared response cache. Runs over stdio or as a stateless Streamable HTTP service, with a hardened Docker image and one-click Render deploy.
+#### [il-opendata-mcp](https://github.com/Shtibel1/il-opendata-mcp) · v0.8.0
+MCP server for data.gov.il (CKAN) so agents can browse publishing ministries, search datasets (with organization, tag, format filters and recency sorting), inspect resources and query datastore records. v0.8.0 adds `search_datasets` tag/format filtering, `recent`/`newest` sorting with `metadata_modified`, and four MCP prompts with argument completion (`explore_dataset`, `find_datasets`, `compare_by_field`, `audit_resource_quality`). Joins `profile_resource`, `count_records`, `list_field_values`, MCP resources and a shared response cache; stdio or stateless Streamable HTTP with hardened Docker image and Render deploy.
 
 `TypeScript` `MCP` `CKAN` `Streamable HTTP` `Docker` `open-data`
 
