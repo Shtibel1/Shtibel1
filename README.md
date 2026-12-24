@@ -64,8 +64,8 @@ MCP server for the Israel Central Bureau of Statistics price indices: the CPI (�
 <tr>
 <td width="50%" valign="top">
 
-#### [hebrew-il-mcp](https://github.com/Shtibel1/hebrew-il-mcp) · v0.9.0
-MCP server giving AI agents deterministic Israeli & Hebrew tools (stdio or stateless Streamable HTTP): ת״ז / ח.פ validation, phone normalization, Israeli IBAN, plates, postal codes / city lookup (מיקוד), date-aware מע״מ, bank holidays / business days, Hebrew calendar, gematria, and MCP resources (`hebrew-il://today` in Israel time, VAT history, bank codes, localities, holidays per year). New in v0.9.0: `fix_keyboard_layout` fixes text typed on the wrong keyboard layout (ג'יבריש) with an exact Israeli-keyboard key map — `akuo' nv eurv?` → `שלום, מה קורה?`, `יקךךם` → `hello` — converting `,`/`.`/`;` to ת/ץ/ף only inside words. Also numbers and shekel amounts in Hebrew words (סכום במילים) with correct gender agreement. 18 tools, 147 tests.
+#### [hebrew-il-mcp](https://github.com/Shtibel1/hebrew-il-mcp) · v0.10.0
+MCP server giving AI agents deterministic Israeli & Hebrew tools (stdio or stateless Streamable HTTP): ת״ז / ח.פ validation, phone normalization, Israeli IBAN, plates, postal codes / city lookup (מיקוד), date-aware מע״מ, bank holidays / business days, Hebrew calendar, gematria, and MCP resources (`hebrew-il://today` in Israel time, VAT history, bank codes, localities, holidays per year). New in v0.10.0: `validate_israeli_bank_account` validates Israeli domestic bank accounts against the official MASAV (May 2025) check-digit specification across all 24 participants (traditional banks, One Zero, Bank Esh, and PSPs) and returns the computed Israeli IBAN. Also `fix_keyboard_layout` (ג'יבריש) and numbers / shekel amounts in Hebrew words (סכום במילים). 19 tools, 163 tests.
 
 `TypeScript` `MCP` `Zod` `Vitest`
 
