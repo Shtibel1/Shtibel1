@@ -6,7 +6,7 @@
 <br/>שלום 👋 — I build tools that make agents reliable on real-world Israeli data.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Shtibel1-181717?logo=github)](https://github.com/Shtibel1)
-[![il-transit-mcp](https://img.shields.io/badge/latest-il--transit--mcp-0284c7)](https://github.com/Shtibel1/il-transit-mcp)
+[![mcp-probe](https://img.shields.io/badge/latest-mcp--probe-0284c7)](https://github.com/Shtibel1/mcp-probe)
 
 </div>
 
@@ -24,10 +24,10 @@
 <tr>
 <td colspan="2" valign="top">
 
-#### [il-transit-mcp](https://github.com/Shtibel1/il-transit-mcp) · v0.2.0 · new
-MCP server for Israeli public transit powered by the Open Bus Stride API (GTFS + SIRI, no API key): bilingual Hebrew/English operator lookup (Egged, Dan, Israel Railways, Kavim, Metropoline, Cfir, Dankal...), route search with parsed `<->` origin/destination and GTFS route type labels, stop search by 5-digit MOT code (`מק"ט תחנה`) or hyphen-normalized Hebrew city, nearby-stop geo search by coordinates and radius with walking-time estimates, stop-level timetables within a bounded Israel-time window, route-level scheduled departures with Israel-time formatting and average headway, ordered stop-by-stop ride itineraries, planned-vs-actual route reliability (execution rate, ghost buses, on-time/early/late buckets, avg/median/p90/max delays), national operator performance scorecards, and real-time SIRI GPS vehicle locations with speed and active-vehicle summaries. 12 tools and 2 MCP resources (`transit://operators`, `transit://reliability/yesterday`); 91 offline tests replay recorded live Stride API responses; stdio or stateless Streamable HTTP, with non-root Docker.
+#### [mcp-probe](https://github.com/Shtibel1/mcp-probe) · v0.1.0 · new
+CLI and TypeScript library for auditing MCP servers over stdio and Streamable HTTP. Lints tools, resources and prompts with 14 rules (missing descriptions, `required` fields that do not exist, untyped arrays, duplicate names...), estimates what each tool costs in context against 128k and 200k windows, and runs declarative YAML/JSON contract tests with text, regex, JSON-path, latency and expected-error checks. Reports as terminal output, JSON, Markdown for GitHub step summaries or JUnit XML, with exit codes made for CI. 172 tests, including end-to-end runs against real MCP servers over both transports.
 
-`TypeScript` `MCP` `GTFS` `SIRI` `Streamable HTTP` `Docker` `open-data`
+`TypeScript` `MCP` `CLI` `Zod` `Contract testing` `Vitest` `CI/CD`
 
 </td>
 </tr>
@@ -80,7 +80,15 @@ MCP server for data.gov.il (CKAN) so agents can browse publishing ministries, se
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+#### [il-transit-mcp](https://github.com/Shtibel1/il-transit-mcp) · v0.2.0
+MCP server for Israeli public transit powered by the Open Bus Stride API (GTFS + SIRI, no API key): bilingual Hebrew/English operator lookup (Egged, Dan, Israel Railways, Kavim, Metropoline, Cfir, Dankal...), route search with parsed `<->` origin/destination and GTFS route type labels, stop search by 5-digit MOT code (`מק"ט תחנה`) or hyphen-normalized Hebrew city, nearby-stop geo search by coordinates and radius with walking-time estimates, stop-level timetables within a bounded Israel-time window, route-level scheduled departures with Israel-time formatting and average headway, ordered stop-by-stop ride itineraries, planned-vs-actual route reliability (execution rate, ghost buses, on-time/early/late buckets, avg/median/p90/max delays), national operator performance scorecards, and real-time SIRI GPS vehicle locations with speed and active-vehicle summaries. 12 tools and 2 MCP resources (`transit://operators`, `transit://reliability/yesterday`); 91 offline tests replay recorded live Stride API responses; stdio or stateless Streamable HTTP, with non-root Docker.
+
+`TypeScript` `MCP` `GTFS` `SIRI` `Streamable HTTP` `Docker` `open-data`
+
+</td>
+<td width="50%" valign="top">
 
 #### [boi-mcp](https://github.com/Shtibel1/boi-mcp) · v0.6.0
 MCP server for Bank of Israel public data: official representative exchange rates (שערים יציגים) for 14 currencies, rate on any date with previous-business-day fallback, history with min/max/change, ILS and cross-currency conversion, multi-currency comparison against the shekel (volatility, max drawdown, basket move), the shekel's nominal effective (trade-weighted) exchange rate index, the BOI policy interest rate with every change in basis points, and (v0.4.0) inflation expectations from four sources checked against the 1–3% target plus the nominal/real zero-coupon government yield curve with break-even inflation per tenor, curve shape and 12-month changes. New in v0.5.0: USD/ILS volatility — weekly implied volatility from OTC options against the advanced- and emerging-market averages, next to realized 20-day volatility, with the implied-minus-realized gap and a low/normal/elevated regime. New in v0.6.0: the Economic Activity Index (מדד הפעילות הכלכלית) via get_economic_activity / boi://economic-activity — monthly change and 3-month moving average against the BOI's long-term-average and quartile benchmarks, with a pace from contraction to strong and the component contributions of the trend and ten indicator groups. Straight from the BOI SDMX API, no key; MCP resources, a shared TTL response cache, stdio or stateless Streamable HTTP, hardened Docker image.
