@@ -24,8 +24,8 @@
 <tr>
 <td colspan="2" valign="top">
 
-#### [mcp-probe](https://github.com/Shtibel1/mcp-probe) · v0.1.0 · new
-CLI and TypeScript library for auditing MCP servers over stdio and Streamable HTTP. Lints tools, resources and prompts with 14 rules (missing descriptions, `required` fields that do not exist, untyped arrays, duplicate names...), estimates what each tool costs in context against 128k and 200k windows, and runs declarative YAML/JSON contract tests with text, regex, JSON-path, latency and expected-error checks. Reports as terminal output, JSON, Markdown for GitHub step summaries or JUnit XML, with exit codes made for CI. 172 tests, including end-to-end runs against real MCP servers over both transports.
+#### [mcp-probe](https://github.com/Shtibel1/mcp-probe) · v0.2.0
+CLI and TypeScript library for auditing MCP servers over stdio and Streamable HTTP. Lints tools, resources and prompts with 14 rules (missing descriptions, `required` fields that do not exist, untyped arrays, duplicate names...), estimates what each tool costs in context against 128k and 200k windows, and runs declarative YAML/JSON contract tests with text, regex, JSON-path, latency and expected-error checks. New in v0.2.0: catalog snapshots and a breaking-change diff that catches removed tools, new required inputs and narrower types or enums, with token deltas per tool. Reports as terminal output, JSON, Markdown for GitHub step summaries or JUnit XML, with exit codes made for CI. 295 tests, including end-to-end runs against real MCP servers over both transports.
 
 `TypeScript` `MCP` `CLI` `Zod` `Contract testing` `Vitest` `CI/CD`
 
