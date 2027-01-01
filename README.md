@@ -6,7 +6,7 @@
 <br/>שלום 👋 — I build tools that make agents reliable on real-world Israeli data.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Shtibel1-181717?logo=github)](https://github.com/Shtibel1)
-[![mcp-probe](https://img.shields.io/badge/latest-mcp--probe-0284c7)](https://github.com/Shtibel1/mcp-probe)
+[![obudget-mcp](https://img.shields.io/badge/latest-obudget--mcp-0284c7)](https://github.com/Shtibel1/obudget-mcp)
 
 </div>
 
@@ -21,6 +21,16 @@
 ### 🚀 Featured projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+#### [obudget-mcp](https://github.com/Shtibel1/obudget-mcp) · v0.1.0
+MCP server for Israeli public money over the open BudgetKey API (מפתח התקציב), no API key: state budget items at every level from ministry to line item with allocated / revised / executed amounts, codes accepted in budget-book notation (`20.61`), year-by-year history back to 1997 with execution rate, year-over-year change and CAGR, and past years read correctly from BudgetKey's cross-year redirects. Follows the money to organizations — companies, non-profits and municipalities with what each received and their top government payers by topic — and searches procurement contracts (sort by volume, active only), support grants (תמיכות), tenders and exemptions, government decisions, Finance Committee budget transfers (העברות תקציביות) and municipal budgets per city, plus `search_everything` across all eight datasets and guarded read-only SQL (`run_sql`, `list_tables`, `describe_table`) for aggregations. 15 tools, resources and templates and a `budget_deep_dive` prompt; 137 tests replay recorded API responses; stdio or stateless Streamable HTTP, with Docker.
+
+`TypeScript` `MCP` `Elasticsearch API` `SQL` `Streamable HTTP` `Docker` `open-data`
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
